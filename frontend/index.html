@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EduQuest AI - Online Examination System</title>
+    
+    <!-- Google Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+    
+    <!-- Tailwind CSS with custom configuration matching the Stitch design system -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "inverse-surface": "#2e3132",
+              "outline": "#757682",
+              "on-secondary-fixed": "#0f0069",
+              "on-tertiary-fixed-variant": "#005236",
+              "on-primary-fixed-variant": "#264191",
+              "primary-fixed": "#dce1ff",
+              "surface-bright": "#f8f9fb",
+              "on-primary": "#ffffff",
+              "on-surface": "#191c1e",
+              "on-tertiary": "#ffffff",
+              "surface-container-highest": "#e1e2e4",
+              "tertiary-fixed": "#6ffbbe",
+              "primary": "#00236f", // Navy
+              "on-secondary-fixed-variant": "#3323cc",
+              "error-container": "#ffdad6",
+              "on-tertiary-fixed": "#002113",
+              "on-error-container": "#93000a",
+              "tertiary": "#00311f",
+              "surface-variant": "#e1e2e4",
+              "inverse-primary": "#b6c4ff",
+              "on-primary-fixed": "#00164e",
+              "on-primary-container": "#90a8ff",
+              "primary-fixed-dim": "#b6c4ff",
+              "surface-container-lowest": "#ffffff",
+              "surface-dim": "#d9dadc",
+              "secondary-fixed": "#e2dfff",
+              "tertiary-fixed-dim": "#4edea3",
+              "background": "#f8f9fb",
+              "tertiary-container": "#004a31",
+              "error": "#ba1a1a",
+              "surface-container": "#edeef0",
+              "surface": "#f8f9fb",
+              "inverse-on-surface": "#f0f1f3",
+              "on-error": "#ffffff",
+              "outline-variant": "#c5c5d3",
+              "secondary-fixed-dim": "#c3c0ff",
+              "secondary-container": "#645efb",
+              "primary-container": "#1e3a8a",
+              "secondary": "#4b41e1", // Indigo
+              "surface-container-high": "#e7e8ea",
+              "surface-container-low": "#f3f4f6",
+              "on-tertiary-container": "#27c38a",
+              "on-secondary-container": "#fffbff",
+              "surface-tint": "#4059aa",
+              "on-surface-variant": "#444651",
+              "on-secondary": "#ffffff",
+              "on-background": "#191c1e"
+            },
+            borderRadius: {
+              "DEFAULT": "0.25rem",
+              "lg": "0.5rem",
+              "xl": "0.75rem",
+              "full": "9999px"
+            },
+            spacing: {
+              "base": "8px",
+              "container-max": "1280px",
+              "margin-desktop": "48px",
+              "margin-mobile": "16px",
+              "gutter": "24px"
+            },
+            fontFamily: {
+              "label-md": ["Inter"],
+              "label-sm": ["Inter"],
+              "headline-md": ["Inter"],
+              "headline-lg-mobile": ["Inter"],
+              "headline-xl": ["Inter"],
+              "headline-lg": ["Inter"],
+              "body-lg": ["Inter"],
+              "body-md": ["Inter"]
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      /* Custom background & glass */
+      .glass-panel {
+        background: rgba(255, 255, 255, 0.8);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+      }
+    </style>
+  </head>
+  <body class="bg-surface font-body-md text-on-surface">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
